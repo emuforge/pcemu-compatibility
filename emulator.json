@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "pcemu",
+  "system": "pce",
+  "system_name": "PC Engine / TurboGrafx-16",
+  "about": "A PC Engine / TurboGrafx-16, SuperGrafx and CD-ROM2 emulator in Rust, written from scratch.",
+  "source": "emuforge/pcemu",
+  "docs": "/pcemu/",
+  "media": "/pcemu-compatibility/"
+}
